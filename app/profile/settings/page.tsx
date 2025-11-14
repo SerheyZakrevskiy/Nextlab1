@@ -1,5 +1,5 @@
 export default function Settings() {
   return (
-    <p>Hello FROM PAGES FAVORITE</p>
+    <p>Hello FROM PAGES SETTINGS</p>
   );
 }
