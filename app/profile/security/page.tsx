@@ -1,5 +1,3 @@
 export default function Security() {
-  return (
-    <p>Hello FROM PAGES SECURITY</p>
-  );
+	return <p>Hello FROM PAGES SECURITY</p>;
 }
