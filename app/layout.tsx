@@ -1,7 +1,9 @@
 'use client';
-import './globals.scss';
+import './styles/globals.scss';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import Button from '@mui/material/Button';
+
 
 export default function RootLayout({
 	children,
@@ -21,7 +23,13 @@ export default function RootLayout({
 	return (
 		<html lang="en">
 			<body>
-				<nav className="flex justify-center gap-6 bg-gray-800 text-sm font-medium py-4 shadow-md text-color white">
+				<nav className='navbar'>
+					    <div>
+      <h1>Articles</h1>
+      <Button variant="contained" color="primary">
+        MUI Button
+      </Button>
+    </div>
 					{navLinks.map((link) => {
 						const isActive = pathname === link.href;
 
@@ -41,7 +49,7 @@ export default function RootLayout({
 					})}
 				</nav>
 
-				<main className="max-w-4xl mx-auto p-8">{children}</main>
+				<main>{children}</main>
 			</body>
 		</html>
 	);

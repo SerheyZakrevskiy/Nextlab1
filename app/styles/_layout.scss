@@ -1,0 +1,30 @@
+@use './variables' as *;
+@use './mixins' as *;
+
+.navbar {
+  background: $primary;
+  padding: $space-md 0;
+  box-shadow: $shadow;
+
+  .container {
+    @include container;
+    display: flex;
+    gap: 24px;
+  }
+
+  a {
+    color: $text-light;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.2s;
+
+    &:hover {
+      color: $primary-light;
+    }
+  }
+}
+
+.page-container {
+  @include container;
+  padding-top: $space-lg;
+}

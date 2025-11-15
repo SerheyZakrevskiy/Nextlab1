@@ -1,0 +1,25 @@
+@use './variables' as *;
+
+body {
+  font-family: $font-main;
+  background: $bg;
+  color: $text-main;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: $space-md;
+  font-weight: 700;
+}
+
+p {
+  margin-bottom: $space-sm;
+  line-height: 1.6;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
